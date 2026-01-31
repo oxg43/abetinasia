@@ -1,0 +1,5 @@
+Time,Competition,Selection,Home,Away,Odds,p_model,frac_kelly,stake,expected_value,BTTS,lambda_home,lambda_away,BTTS_model,Exp_total_goals,BTTS_rec,BTTS_stake
+18:15,1	x	2		1	2		o	u	yes	no,Beitar Jerusalem FC (1),Beitar Jerusalem FC,Hapoel Haifa,1.401,0.7348,0.0367,2.53,1.93,no,,,,,NO,0
+18:00,1	x	2		1	2		o	u	yes	no,Beşiktaş JK (1),Beşiktaş JK,Konyaspor,1.491,0.6952,0.0372,2.56,1.87,yes,,,,,NO,0
+18:00,1.491	4.550	8.070	-1.25	2.098	1.869	3	1.900	2.040	1.716	2.310,Göztepe AŞ (1),Göztepe AŞ,Fatih Karagümrük SK,1.53,0.6783,0.0357,2.46,1.76,no,,,,,NO,0
+18:30,1	x	2		1	2		o	u	yes	no,Maccabi Haifa FC (1),Maccabi Haifa FC,Ironi Tiberias,1.323,0.7678,0.0244,1.68,1.32,no,,,,,NO,0
